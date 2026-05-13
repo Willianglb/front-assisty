@@ -13,7 +13,6 @@ export function ThemeToggle() {
       aria-label="Alternar tema"
     >
       {theme === 'dark' ? '☀️' : '🌙'}
-      <span style={{ marginLeft: 4 }}>{theme === 'dark' ? 'Claro' : 'Escuro'}</span>
     </button>
   );
 }
